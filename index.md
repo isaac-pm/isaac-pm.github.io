@@ -248,7 +248,7 @@
 
 <ul class="compact">
   <li>Instructor — Introduction to HPC Workshop, 60+ participants across two editions, UNA <span class="when">· 2025, 2026</span></li>
-  <li>Invited Speaker — “From International Experience to Research: HPC and AI from Costa Rica,” IEEE Student Branch, UNA <span class="when">· May 2026</span></li>
+  <li>Invited Speaker — “From International Experience to Research: HPC and AI from Costa Rica,” IEEE Student Branch, UNA <span class="when">· Sept. 2026</span></li>
   <li>1st Place, Team Challenge — Costa Rica HPC School (Kokkos & MPI), CNCA <span class="when">· Jan. 2025</span></li>
   <li>Participant & Local Organizing Support — CERN Latin-American School of High-Energy Physics (CLASHEP) <span class="when">· May 2025</span></li>
   <li>Instructor — Free Community Python Course, 100+ participants, Cisco NetAcad & UNA <span class="when">· 2023 — 2024</span></li>
